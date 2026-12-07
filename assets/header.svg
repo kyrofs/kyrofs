@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">kyrofs</title>
+  <desc id="desc">Личный узел в сети. Синяя палитра, тонкие связи между тремя хостами и небольшая музыкальная отсылка #2016.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071b31"/><stop offset=".55" stop-color="#174165"/><stop offset="1" stop-color="#0a203c"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#6398bf" stop-opacity=".2"/><stop offset="1" stop-color="#6398bf" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b6d6ef" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1280" height="360" rx="8" fill="url(#sky)"/>
+  <rect width="1280" height="360" rx="8" fill="url(#grid)"/>
+  <ellipse cx="250" cy="30" rx="750" ry="450" fill="url(#light)"/>
+  <g stroke="#b6d6ef" stroke-opacity=".22" fill="none">
+    <path d="M786 228 930 114 1118 210 1012 286 786 228 1118 210M930 114 1012 286"/>
+    <circle cx="786" cy="228" r="4"/><circle cx="930" cy="114" r="4"/><circle cx="1118" cy="210" r="4"/><circle cx="1012" cy="286" r="4"/>
+    <path d="M36 28h20M46 18v20M1224 322h20M1234 312v20"/>
+  </g>
+  <g fill="#a7c7df" font-family="Consolas,monospace" font-size="14">
+    <text x="751" y="260">katana</text><text x="896" y="91">fx-6300</text><text x="1130" y="216">srv01</text>
+  </g>
+  <text x="72" y="81" fill="#a7c7df" font-family="Consolas,monospace" font-size="14" letter-spacing="2">ЛИЧНЫЙ УЗЕЛ В СЕТИ</text>
+  <text x="63" y="223" fill="#edf6ff" font-family="Segoe UI,Arial,sans-serif" font-size="142" font-weight="700" letter-spacing="-9">kyrofs<tspan fill="#a4d5ff">.</tspan></text>
+  <text x="74" y="288" fill="#bad0e4" font-family="Segoe UI,Arial,sans-serif" font-size="23">Linux / сети / железо</text>
+  <text x="1120" y="69" fill="#b4cee4" font-family="Consolas,monospace" font-size="21">#2016</text>
+</svg>
